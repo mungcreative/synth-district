@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mungcreative.github.io/synth-district/sitemap.xml
