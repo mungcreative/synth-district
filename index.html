@@ -277,7 +277,7 @@ main{position:relative;z-index:1}
 
 /* ---------- nexus ---------- */
 .nexus{position:relative;overflow:hidden;border-top:1px solid rgba(168,85,247,.2)}
-.nexus::before{content:"NEXUS";position:absolute;left:50%;top:clamp(150px,22vw,300px);transform:translateX(-50%);
+.nexus::before{content:"NEXUS";position:absolute;left:50%;bottom:clamp(-30px,-1vw,0px);transform:translateX(-50%);
   font-family:var(--display);font-weight:700;font-size:clamp(120px,26vw,340px);letter-spacing:.06em;line-height:1;
   color:transparent;-webkit-text-stroke:1px rgba(168,85,247,.18);pointer-events:none;user-select:none;white-space:nowrap}
 .nexus .sec-head{position:relative;z-index:1}
@@ -287,7 +287,7 @@ main{position:relative;z-index:1}
 .tcard .frame::after{background:linear-gradient(180deg,transparent 40%,rgba(6,9,19,.9) 100%)}
 .tcard img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .8s ease,filter .6s}
 .tcard:hover img{transform:scale(1.04)}
-.tcard .soon{position:absolute;z-index:2;right:12px;top:12px}
+.tcard .soon{position:absolute;z-index:2;left:12px;top:12px;right:auto;background:rgba(4,7,15,.78);backdrop-filter:blur(5px)}
 .tc-body{padding:16px 18px 20px;position:relative;z-index:2}
 .tc-body h3{font-size:17px;letter-spacing:.03em}
 .tc-body p{margin-top:7px;color:var(--muted);font-size:12.5px;font-weight:300;line-height:1.55}
