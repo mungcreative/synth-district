@@ -1151,7 +1151,7 @@ document.querySelectorAll('#langList button').forEach(function(b){
 /* ============ nav, menu, reveal ============ */
 (function(){
   var nav = document.getElementById('nav');
-  function onScroll(){ nav.classList.toggle('scrolled', window.scrollY > 30); }
+  function onScroll(){ nav.classList.toggle('scrolled', window.scrollY > 30); if (window.scrollY > 60 && nav.classList.contains('menu-open')) { nav.classList.remove('menu-open'); document.getElementById('menuBtn').setAttribute('aria-expanded','false'); } }
   window.addEventListener('scroll', onScroll, {passive:true});
   onScroll();
 
