@@ -1209,8 +1209,9 @@ document.querySelectorAll('#langList button').forEach(function(b){
 
   function open(workId, ratio){
     var idx = 0;
+    var target = ('0' + workId).slice(-2);
     for (var i = 0; i < ENTRIES.length; i++){
-      if (ENTRIES[i].work.n === workId && ENTRIES[i].ratio === ratio) { idx = i; break; }
+      if (ENTRIES[i].work.n === target && ENTRIES[i].ratio === ratio) { idx = i; break; }
     }
     pos = idx;
     lastFocus = document.activeElement;
