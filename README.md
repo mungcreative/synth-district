@@ -34,7 +34,7 @@ Every outbound product link carries `?utm_source=synthdistrict_site&utm_medium=r
   Every language must carry the same key set; the markup uses `data-i18n` / `data-i18n-aria`.
 - Adding a work: add images under `assets/img/works/`, add an entry to `WORKS` (product ID + three paths),
   and add a card in the collection grid.
-- `buy_click` (GA4 `G-WFF1QNCBRG`) is mapped by Payhip product ID in the `PRODUCTS` table at the bottom.
+- `buy_click` (GA4 `G-MM97B1J0D6`) is mapped by Payhip product ID in the `PRODUCTS` table at the bottom.
 
 ## Notes
 
